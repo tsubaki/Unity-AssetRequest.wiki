@@ -22,6 +22,5 @@
 4. input content id.
 5. click "save" button
 
-![image](wiki/Image/20150729023122.gif)
 ![content id](wiki/Image/20150729022356.png)
-
+![image](wiki/Image/20150729023122.gif)
