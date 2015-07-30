@@ -6,7 +6,7 @@
 
 ![image](wiki/Image/20150729014704.png)
 
-##Behaviour
+##Feature
 
 1.  search "RequestFile"( ImportPackages*.imp ) under Assets folder.
 2.  search files request by RequestFile
