@@ -4,7 +4,7 @@
 
 "Asset Request" is the asset that requires the import of the package if it does not contain the specified file in the asset.
 
-![image](Image/20150729014704.png)
+![image](wiki/Image/20150729014704.png)
 
 ##Behaviour
 
@@ -12,7 +12,7 @@
 2.  search files request by RequestFile
 3.  Click "A$” button to open the desired Asset page if could not found request assets.
 
-![import image](Image/20150729015044.gif)
+![import image](wiki/Image/20150729015044.gif)
 
 ##How to make request files.
 
@@ -22,6 +22,6 @@
 4. input content id.
 5. click "save" button
 
-![image](Image/20150729023122.gif)
-![content id](Image/20150729022356.png)
+![image](wiki/Image/20150729023122.gif)
+![content id](wiki/Image/20150729022356.png)
 
